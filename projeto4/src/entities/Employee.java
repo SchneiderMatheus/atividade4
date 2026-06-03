@@ -11,6 +11,10 @@ public class Employee {
     }
 
     public void increaseSalary(double percentage){
-        this.grossSalary = grossSalary + ((percentage*100)*grossSalary);
+        this.grossSalary = (this.grossSalary + ((percentage/100)*this.grossSalary));
+    }
+
+    public String toString(){
+        return name +", $"+ netSalary();
     }
 }

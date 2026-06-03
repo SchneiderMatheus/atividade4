@@ -19,7 +19,12 @@ public class App {
         System.out.print("Tax: ");
         employee.tax = sc.nextDouble();
 
-        
+        System.out.println("Nome: "+employee);
+
+        System.out.println("Which percentage ot increase salary? ");
+        employee.increaseSalary(sc.nextDouble());
+
+        System.out.println("Nome: "+employee);
 
         sc.close();
     }
